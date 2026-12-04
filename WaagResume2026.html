@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Destiny (Dez) Waag | Environmental Résumé</title>
+  <title>Destiny &quot;Dez&quot; Waag | Environmental Résumé</title>
   <link rel="stylesheet" href="./pillar-3.css">
   <!-- Personal color and layout overrides load after Pillar. -->
   <style>
@@ -24,7 +24,9 @@ body { margin: 0; background: #dfe8da; color: var(--ink); font: 1rem/1.55 system
 .resume-header .portfolio { display: block; text-align: center; padding: .4rem .9rem; color: var(--ink); background: var(--leaf); border: 2px solid #16281c; border-radius: .4rem; box-shadow: 3px 3px #16281c; text-decoration: none; font-weight: 650; }
 .resume-header .portfolio:hover, .resume-header .portfolio:focus-visible { text-decoration: underline; }
 .resume-body { padding: clamp(1.25rem,5vw,3rem); }
-.resume-columns { display: grid; grid-template-columns: minmax(0,2fr) minmax(0,1fr); gap: 2.5rem; }
+.resume-columns { display: grid; grid-template-columns: minmax(0,2fr) minmax(0,1fr); grid-template-areas: "work education"; gap: 2.5rem; }
+.resume-work { grid-area: work; }
+.resume-education { grid-area: education; }
 .resume-section-title { color: var(--fern); font-size: 1.25rem; letter-spacing: .035em; text-transform: uppercase; padding-bottom: .45rem; margin: 1.5rem 0 1rem; border-bottom: 2px solid var(--fern); }
 .resume-section-title::after { display: none; }
 .resume-body h3 { font-size: 1.05rem; color: var(--fern); margin: 1rem 0 .45rem; }
@@ -34,7 +36,16 @@ body { margin: 0; background: #dfe8da; color: var(--ink); font: 1rem/1.55 system
 .job::before { content: ""; position: absolute; left: -6px; top: 1.5rem; width: 10px; height: 10px; border-radius: 50%; background: var(--fern); }
 footer { text-align: center; padding: 1rem; }
 footer a { color: var(--fern); }
-@media (max-width: 760px) { .resume-columns { grid-template-columns: 1fr; gap: 0; } .resume-wrapper { padding: 0; } }
+@media (max-width: 760px) {
+  .resume-columns {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "education"
+      "work";
+    gap: 0;
+  }
+  .resume-wrapper { padding: 0; }
+}
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 .header-links { display: grid; gap: .45rem; }
@@ -75,10 +86,10 @@ footer a { color: var(--fern); }
   <article class="resume-wrapper-inner">
     <header class="resume-header">
       <a class="portrait-link" href="https://flic.kr/p/2syCbJZ" aria-label="Headshot2 by Dez Bog on Flickr">
-        <img class="header-portrait" src="https://live.staticflickr.com/65535/55503156549_7160f7c59c_b.jpg" alt="Portrait of Destiny (Dez) Waag">
+        <img class="header-portrait" src="https://live.staticflickr.com/65535/55503156549_7160f7c59c_b.jpg" alt="Portrait of Destiny &quot;Dez&quot; Waag">
       </a>
       <div class="header-details">
-        <h1>Destiny (Dez) Waag</h1>
+        <h1>Destiny &quot;Dez&quot; Waag</h1>
         <p>Environmental &amp; Landscape Technician | Amateur Botanist</p>
         <p>Richmond, VA · <a href="mailto:palustrine-rose@gmail.com">palustrine-rose@gmail.com</a></p>
       </div>
@@ -91,10 +102,54 @@ footer a { color: var(--fern); }
     <div class="resume-body">
       <section>
         <h2 class="resume-section-title">Profile</h2>
-        <p>Environmental studies student at Virginia Commonwealth University with experience in botanical field research, native plant restoration, and laboratory sample coordination. My coursework combines wetland and stream field methods with spatial analysis in ArcGIS Pro and R.</p>
+        <p>Environmental studies student at Virginia Commonwealth University with experience in botanical field research, native plant restoration, and laboratory sample coordination. My coursework combines wetland and stream field methods with spatial analysis in ArcGIS Pro and R. Student member of the Botanical Society of America (BSA) and The Southern Appalachian Botanical Society (SABS).</p>
       </section>
       <div class="resume-columns">
-        <div>
+        <aside class="resume-education">
+<section id="education">
+<h2 class="resume-section-title">Education</h2>
+<p><strong>Virginia Commonwealth University</strong><br>
+Environmental Studies, bachelor’s program<br>
+Richmond, VA · Spring 2024–present</p>
+<p><strong>Old Dominion University</strong><br>
+Biology with a focus in Botany<br>
+Norfolk, VA · Fall 2015–Fall 2019</p>
+<p><strong>Rappahannock County High School</strong><br>
+Advanced Diploma<br>
+Washington, VA · Spring 2015</p>
+</section>
+<section id="environmental-science-skills">
+<h2 class="resume-section-title">Professional Skills</h2>
+<div>
+<section id="field-methods">
+<h3>Field methods</h3>
+<p><strong>Applied Restoration Ecology<br>· ENVS 591</strong></p>
+<ul>
+<li><strong>Wetland delineation:</strong> Assessed hydrophytic vegetation, hydric soils, and wetland hydrology. Flagged wetland boundaries and Chesapeake Bay Resource Protection Area buffers.</li>
+<li><strong>Surveying and mapping:</strong> Mapped wetland and buffer boundaries with an Emlid Reach RTK GPS receiver. Used a Spectra Precision laser level to survey shoreline profiles.</li>
+<li><strong>Stream assessment:</strong> Measured stream cross sections and plotted streambed elevations in Excel. Sampled aquatic macroinvertebrates using seines and D-frame nets for rapid bioassessment.</li>
+<li><strong>Desktop site assessment:</strong> Used U.S. Fish and Wildlife Service IPaC reports and National Wetlands Inventory maps to review restoration sites.</li>
+</ul>
+</section>
+<section id="gis-and-data-analysis">
+<h3>GIS and data analysis</h3>
+<p><strong>Geographic Information Systems<br>· ENVS 521</strong></p>
+<p>Mapped pollution sites in ArcGIS Pro, summarized sites by county, and compared spatial patterns across Virginia.</p>
+<p><strong>Environmental Data Literacy<br>· ENVS 543</strong></p>
+<p>Used R to analyze species observations and climate rasters, then published maps, figures, and interpretations as Quarto reports on GitHub Pages.</p>
+</section>
+<section id="additional-skills">
+<h3>Additional Skills</h3>
+<ul>
+<li><strong>Botany and restoration:</strong> Native and invasive plant identification, phenology monitoring, and invasive plant removal.</li>
+<li><strong>Laboratory operations:</strong> Cryogenic sample coordination, standard operating procedures, and gel electrophoresis.</li>
+<li><strong>Outreach:</strong> Volunteer supervision and hands-on herbarium education.</li>
+</ul>
+</section>
+</div>
+</section>
+        </aside>
+        <div class="resume-work">
 <section id="experience">
 <h2 class="resume-section-title">Experience</h2>
 <section class="job" id="sample-coordinator-thermo-fisher-scientific">
@@ -153,45 +208,13 @@ footer a { color: var(--fern); }
 <ul>
 <li><strong>Elizabeth River Project</strong> — Planted native and rare species to help restore riparian areas in Norfolk, Virginia.</li>
 <li><strong>ODU Phenology Project</strong> — Collected weekly observations at Norfolk Botanical Garden to help track seasonal changes in native plants.</li>
-<li><strong>ODU Botany Club</strong> — Supervised student chapter volunteers at the Kaplan Orchid Conservatory.</li>
-<li><strong>Smithsonian National Museum of Natural History</strong> — Helped lead an herbarium workshop and assisted with hands-on lab activities.</li>
+<li><strong>ODU Botany Club</strong> — Botanical Society of America Student Chapter (BSASC) membership with club participation. Supervised student volunteers at the Kaplan Orchid Conservatory.</li>
+<li><strong>Smithsonian National Museum of Natural History</strong> — Helped lead an herbarium workshop and assisted with sample processing in the lab.</li>
 </ul>
 </section>
 </section>
 
 </div>
-<aside>
-<section id="environmental-science-skills">
-<h2 class="resume-section-title">Environmental Science Skills</h2>
-<p><em>Selected coursework from VCU’s accelerated master’s track</em></p>
-<div>
-<section id="field-methods">
-<h3>Field methods</h3>
-<p><strong>Applied Restoration Ecology<br>· ENVS 591</strong></p>
-<p>Practiced wetland delineation, measured stream cross sections, and plotted streambed elevations from field measurements.</p>
-</section>
-<section id="gis-and-data-analysis">
-<h3>GIS and data analysis</h3>
-<p><strong>Geographic Information Systems<br>· ENVS 521</strong></p>
-<p>Mapped pollution sites in ArcGIS Pro, summarized sites by county, and compared spatial patterns across Virginia.</p>
-<p><strong>Environmental Data Literacy<br>· ENVS 543</strong></p>
-<p>Used R to analyze species observations and climate rasters, then published maps, figures, and interpretations as Quarto reports on GitHub Pages.</p>
-</section>
-</div>
-</section>
-<section id="education">
-<h2 class="resume-section-title">Education</h2>
-<p><strong>Virginia Commonwealth University</strong><br>
-Environmental Studies, bachelor’s program<br>
-Richmond, VA · Spring 2024–present</p>
-<p><strong>Old Dominion University</strong><br>
-Biology with a focus in Botany<br>
-Norfolk, VA · Fall 2015–Fall 2019</p>
-<p><strong>Rappahannock County High School</strong><br>
-Advanced Diploma<br>
-Washington, VA · Spring 2015</p>
-</section>
-</aside>
 </div>
 </div>
 </article>
