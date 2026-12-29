@@ -3,6 +3,7 @@
 **Wetland and stream assessment · Native plant restoration · GIS and environmental data**
 
 **[View my online résumé](https://palustrine-rose.github.io/professionalism/WaagResume2026.html)** 
+**[View my online portfolio](https://palustrine-rose.github.io/professionalism/portfolio.html)**
 
 ## About me
 
